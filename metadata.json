@@ -1,0 +1,5 @@
+{
+  "name": "VCP Ethiopia Dashboard Agent",
+  "description": "A living interactive dashboard for the 'Championing Gender Equality Together – Ethiopia' project, designed to be maintained by a Gemini-powered agent. It provides insights into partners, volunteers, security, finance, and more.",
+  "requestFramePermissions": []
+}
